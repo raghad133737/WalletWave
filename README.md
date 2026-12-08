@@ -25,7 +25,7 @@ Here is how the app looks in action, showing the main dashboard and the category
 | :---: | :---: | :---: |
 | ![All Transactions](Screenshots/dashboard_all.png) | ![Food Filter](Screenshots/dashboard_food.png) | ![Transport Filter](Screenshots/dashboard_transport.png) |
 
-## 🚀 Getting Started
+##  Getting Started
 
 1. **Install Flutter:** Make sure you have Flutter installed on your machine. [Flutter Installation Guide](https://docs.flutter.dev/get-started/install)
 2. **Get dependencies:** 
