@@ -11,13 +11,13 @@ WalletWave is a personal finance tracking app built with Flutter. It helps users
 - **Visuals:** Display income and expenses with different colors (Green/Red).
 - **Localization:** Format currency in Indian Rupees (₹) using the `intl` package.
 
-## 🛠 Built With
+##  Built With
 
 - [Flutter](https://flutter.dev/) - UI framework.
 - [Dart](https://dart.dev/) - Programming language.
 - [intl](https://pub.dev/packages/intl) - For currency formatting.
 
-## 📸 Screenshots
+##  Screenshots
 
 Here is how the app looks in action, showing the main dashboard and the category filtering in real-time:
 
